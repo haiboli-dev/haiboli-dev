@@ -24,13 +24,3 @@ A student & self-taught builder exploring programming, automation, and AI tools.
 ### 🚀 Projects
 
 > Coming soon — working on my first public projects and documenting what I learn along the way.
-
----
-
----
-
-### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=haiboli-dev&show_icons=true&theme=github_dark&hide_border=true" alt="haiboli-dev's GitHub stats" height="165" />
-</p>
