@@ -27,6 +27,8 @@ A student & self-taught builder exploring programming, automation, and AI tools.
 
 ---
 
+---
+
 ### 📊 GitHub Stats
 
 <p align="left">
